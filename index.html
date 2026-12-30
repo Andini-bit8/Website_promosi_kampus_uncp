@@ -16,23 +16,13 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
-  <!-- GOOGLE ANALYTICS 4
-       Ganti G-6GEV4XWJF6 dengan Measurement ID milikmu dari Google Analytics.
-       Tracking baru aktif setelah ID valid dimasukkan dan website dipublikasikan.
-       Uji melalui Reports > Realtime di Google Analytics. -->
+  <!-- GOOGLE ANALYTICS 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6GEV4XWJF6"></script>
   <script>
-    const GA_MEASUREMENT_ID = "G-6GEV4XWJF6";
-    if (/^G-[A-Z0-9]+$/.test(GA_MEASUREMENT_ID) && GA_MEASUREMENT_ID !== "G-6GEV4XWJF6") {
-      const gaScript = document.createElement("script");
-      gaScript.async = true;
-      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_MEASUREMENT_ID;
-      document.head.appendChild(gaScript);
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      window.gtag = gtag;
-      gtag("js", new Date());
-      gtag("config", GA_MEASUREMENT_ID);
-    }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6GEV4XWJF6');
   </script>
 
   <style>
